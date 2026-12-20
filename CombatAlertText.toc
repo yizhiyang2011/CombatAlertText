@@ -1,0 +1,12 @@
+## Interface: 120107
+## Title: CombatAlertText
+## Notes: 离开和进入战斗大文字提示（基于 TinyUntitled 重写）
+## Notes-zhTW: 離開和進入戰鬥大文字提示（基於 TinyUntitled 重寫）
+## Notes-enUS: Large text alert when entering or leaving combat (Rewritten from TinyUntitled)
+## Author: yizhiyang (Original by M / TinyUntitled)
+## IconTexture: Interface\Icons\Item_spellclothbolt
+## Version: 1.0.0
+## SavedVariables: CombatAlertTextDB
+
+CombatAlertText.lua
+Config.lua
